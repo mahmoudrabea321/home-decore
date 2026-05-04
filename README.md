@@ -1,20 +1,57 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🏡 أورا هوم (Aura Home) - Luxury E-Commerce Platform
 
-# Run and deploy your AI Studio app
+A modern, fully responsive, and localized (Arabic/RTL) e-commerce front-end built for a luxury home decor brand. The application provides a seamless shopping experience with a focus on high-quality visuals, smooth animations, and a well-thought-out user flow.
 
-This contains everything you need to run your app locally.
+## ✨ Features
 
-View your app in AI Studio: https://ai.studio/apps/a3e2651a-b12d-4a8a-aca4-d1056e633157
+* **RTL & Arabic Localized:** Fully designed from the ground up for Arabic users with a Right-to-Left (RTL) layout.
+* **Complete Shopping Flow:** Includes a dynamic home page, product catalog with category filtering, detailed product pages, a sliding cart drawer, and a multi-step checkout process.
+* **Admin Dashboard:** A dedicated admin panel (`/admin`) for full CRUD (Create, Read, Update, Delete) operations on the product catalog.
+* **Local Data Persistence:** Utilizes React Context API combined with `localStorage` to persist the user's shopping cart and the admin's product modifications across sessions.
+* **Micro-interactions & UX:** Incorporates Framer Motion for premium page transitions, scroll animations, and interactive component feedback.
+* **Responsive Design:** Mobile-first architecture carefully optimized for mobile phones, tablets, and large desktop screens using Tailwind CSS.
 
-## Run Locally
+## 🛠️ Tech Stack & Skills Demonstrated
 
-**Prerequisites:**  Node.js
+* **Core Framework:** React 18, TypeScript, Vite
+* **Routing & State Management:** React Router DOM v6, React Context API
+* **Styling & Layout:** Tailwind CSS
+* **Animations:** Framer Motion (`motion/react`)
+* **Assets / Icons:** Lucide React
 
+## 🚀 Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+To run this project locally, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone <repository-url>
+   cd <repository-directory>
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   *The application will open on `http://localhost:3000` (or another available port).*
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+   *This command prepares the optimized static files in the `/dist` directory for deployment on platforms like Hostinger, Vercel, Netlify, or GitHub Pages.*
+
+## 📁 Key Project Structure
+
+* `/src/components`: Reusable UI components including the Navigation bar, Footer, and sliding Cart Drawer.
+* `/src/context`: React Context providers holding global application state (`CartContext` and `ProductContext`).
+* `/src/pages`: Distinct page-level views corresponding to application routes (`Home`, `Shop`, `ProductDetail`, `Checkout`, `Admin`).
+* `/src/data`: Contains the initial product seeding data and TypeScript interfaces for data models.
+
+---
+*This project was built to demonstrate proficiency in modern frontend development practices, clean UI/UX implementation, component-driven architecture, and robust state management using React & TypeScript.*
